@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+requests
+python-dotenv
+ddgs
+beautifulsoup4
+lxml
+playwright
+pillow
